@@ -1,0 +1,2 @@
+- Bugfix: Weather was cleared on sending messages
+- Config is now reloaded, when the file changes.
