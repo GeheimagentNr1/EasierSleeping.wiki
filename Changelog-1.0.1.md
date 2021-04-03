@@ -1,2 +1,1 @@
-- Bugfix: Weather was cleared on sending messages
-- Config is now reloaded, when the file changes.
+- Mod now works for Forge 1.16.1-32.0.67 and later
