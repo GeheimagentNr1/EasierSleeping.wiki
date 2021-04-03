@@ -1,7 +1,7 @@
-Welcome to the EasierSleeping wiki!  
+Welcome to the Easier Sleeping wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mumble-integration).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/easier-sleeping).
 
 ## Versions
 * [[1.X.X]] (Current)
@@ -17,6 +17,9 @@ EOS / Unsupported         |
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
+* [[1.0.1|Changelog 1.0.1]]
+* [[1.0.2|Changelog 1.0.2]]
 * [[1.1.0|Changelog 1.1.0]]
 * [[1.1.1|Changelog 1.1.1]]
+* [[1.2.0|Changelog 1.2.0]]
 * [[2.0.0|Changelog 2.0.0]] (Not Released)
