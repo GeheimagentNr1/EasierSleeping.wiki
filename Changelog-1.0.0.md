@@ -1,0 +1,3 @@
+- Mod can be activated in any dimension existing.
+- Only the set percentage on players have to sleep.
+- Dynamic Messages can be set.
