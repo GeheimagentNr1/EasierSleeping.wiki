@@ -1,0 +1,1 @@
+- Bugfix: dimensions list config comment fixed
