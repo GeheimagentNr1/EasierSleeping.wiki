@@ -1,0 +1,2 @@
+- Bugfix: On sleep time was always be reset (to days 0)
+- Bugfix: Weather was reset for 6000 ticks now to 0, so weather should not be every day the same
