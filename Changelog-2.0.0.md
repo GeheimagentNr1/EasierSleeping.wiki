@@ -1,3 +1,4 @@
 - IMPORTANT: Changed COMMON config to SERVER config, the name changed from "easier_sleeping.toml" to "easier_sleeping-server.toml". The config can now can be found in the "serverconfig" directory in the "world" directory
+- Updated mod metadata
 - Added config option "all_players_rest": If true, the time since last rest is reset for all players, if enough other players are successfully sleeping. So not every player has to sleep to prevent phantom spawning for him.
   - Added a command to show and to set this flag.
