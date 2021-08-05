@@ -1,0 +1,1 @@
+- Added a block/bed blacklist config option that contains a block list, which will be ignored for sleep percentage
