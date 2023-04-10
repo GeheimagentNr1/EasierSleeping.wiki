@@ -1,0 +1,1 @@
+- Fix that cats gifts work after sleeping
