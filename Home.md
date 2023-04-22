@@ -1,7 +1,7 @@
 Welcome to the Easier Sleeping wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/easier-sleeping).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/easier-sleeping) and [Modrinth](https://modrinth.com/mod/easier-sleeping).  
 
 ## Versions
 * [[1.X.X]]
