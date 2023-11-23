@@ -17,5 +17,6 @@
 * [[2.1.1|Changelog 2.1.1]]
 * [[2.1.2|Changelog 2.1.2]]
 * [[2.1.3|Changelog 2.1.3]]
+* [[3.0.0|Changelog 3.0.0]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/easier-sleeping/files)
