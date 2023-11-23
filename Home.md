@@ -7,7 +7,7 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/eas
 * [[1.X.X]]
 * [[2.0.X]]
 * [[2.1.X]]
-* [[3.0.0]] (Current)
+* [[3.X.X]] (Current)
 
 ## Support
 Support                   | Supported Minecraft Versions
