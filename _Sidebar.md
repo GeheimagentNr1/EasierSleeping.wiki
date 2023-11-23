@@ -3,8 +3,8 @@
 ## Versions
 * [[1.X.X]]
 * [[2.0.X]]
-* [[2.1.X]] (Current)
-* [[3.0.0]]
+* [[2.1.X]]
+* [[3.0.0]] (Current)
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
